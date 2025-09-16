@@ -7,85 +7,98 @@
   <link rel="stylesheet" href="estilos.css">
 </head>
 <body>
-  <header>
-    <div class="logo">
-      <img src="img/IMG1.png" alt="Logo Agência Criativa Web">
-      <h1>Agência Criativa Web</h1>
+
+  <header class="header">
+    <div class="header__logo-container">
+      <img src="img/IMG1.png" alt="Logo Agência Criativa Web" class="header__logo-img">
+      <h1 class="header__title">Agência Criativa Web</h1>
     </div>
-    <nav>
-      <ul class="menu">
-        <li><a href="#home">Home</a></li>
-        <li><a href="#sobre">Sobre Nós</a></li>
-        <li><a href="#servicos">Serviços</a></li>
-        <li><a href="#depoimentos">Depoimentos</a></li>
-        <li><a href="#contato">Contato</a></li>
+    <nav class="nav">
+      <button class="nav__toggle" aria-label="Abrir menu">☰</button>
+      <ul class="nav__list">
+        <li class="nav__item"><a href="#home" class="nav__link">Home</a></li>
+        <li class="nav__item"><a href="#sobre" class="nav__link">Sobre Nós</a></li>
+        <li class="nav__item"><a href="#servicos" class="nav__link">Serviços</a></li>
+        <li class="nav__item"><a href="#depoimentos" class="nav__link">Depoimentos</a></li>
+        <li class="nav__item"><a href="#contato" class="nav__link">Contato</a></li>
       </ul>
-      <button class="menu-toggle">☰</button>
     </nav>
   </header>
 
-  <section id="home" class="banner">
-    <picture>
-      <source srcset="img/IMG2.jpg" media="(min-width: 768px)">
-      <img src="img/IMG2.jpeg" alt="Banner Agência" class="img-responsiva">
-    </picture>
-    <div class="banner-texto">
-      <h2>Transformamos ideias em experiências digitais</h2>
-      <p>Design moderno, soluções criativas e resultados que impressionam.</p>
-    </div>
-  </section>
+  <main>
+    <section id="home" class="banner">
+      <picture>
+        <source srcset="img/IMG2.jpg" media="(min-width: 768px)">
+        <img src="img/IMG2.jpeg" alt="Banner Agência" class="banner__image">
+      </picture>
+      <div class="banner__content">
+        <h2 class="banner__title">Transformamos ideias em experiências digitais</h2>
+        <p class="banner__subtitle">Design moderno, soluções criativas e resultados que impressionam.</p>
+      </div>
+    </section>
 
-  <section id="sobre">
-    <h2>Sobre Nós</h2>
-    <p>
-      Somos uma agência digital focada em criar experiências visuais que
-      fortalecem marcas e conectam pessoas. Valorizamos criatividade,
-      inovação e compromisso com resultados.
-    </p>
-  </section>
+    <section id="sobre" class="section">
+      <div class="container">
+        <h2 class="section__title">Sobre Nós</h2>
+        <p class="section__description">
+          Somos uma agência digital focada em criar experiências visuais que
+          fortalecem marcas e conectam pessoas. Valorizamos criatividade,
+          inovação e compromisso com resultados.
+        </p>
+      </div>
+    </section>
 
-  <section id="servicos">
-    <h2>Nossos Serviços</h2>
-    <div class="grid-servicos">
-      <div class="servico">🎨 Design Gráfico</div>
-      <div class="servico">💻 Desenvolvimento Web</div>
-      <div class="servico">✨ Branding</div>
-      <div class="servico">📱 Social Media</div>
-      <div class="servico">🛍️ E-commerce</div>
-      <div class="servico">🔍 SEO & Marketing Digital</div>
-    </div>
-  </section>
+    <section id="servicos" class="section section--background">
+      <div class="container">
+        <h2 class="section__title">Nossos Serviços</h2>
+        <div class="services-grid">
+          <div class="service-card">🎨 Design Gráfico</div>
+          <div class="service-card">💻 Desenvolvimento Web</div>
+          <div class="service-card">✨ Branding</div>
+          <div class="service-card">📱 Social Media</div>
+          <div class="service-card">🛍️ E-commerce</div>
+          <div class="service-card">🔍 SEO & Marketing Digital</div>
+        </div>
+      </div>
+    </section>
 
-  <section id="depoimentos">
-    <h2>O que nossos clientes dizem</h2>
-    <div class="depoimentos-container">
-      <blockquote>
-        "A Agência Criativa Web transformou a presença online da minha empresa."
-        <cite>- Maria Silva</cite>
-      </blockquote>
-      <blockquote>
-        "Profissionais criativos e comprometidos. Super recomendo!"
-        <cite>- João Pereira</cite>
-      </blockquote>
-    </div>
-  </section>
+    <section id="depoimentos" class="section">
+      <div class="container">
+        <h2 class="section__title">O que nossos clientes dizem</h2>
+        <div class="testimonial-container">
+          <blockquote class="testimonial">
+            <p class="testimonial__text">"A Agência Criativa Web transformou a presença online da minha empresa."</p>
+            <cite class="testimonial__author">- Maria Silva</cite>
+          </blockquote>
+          <blockquote class="testimonial">
+            <p class="testimonial__text">"Profissionais criativos e comprometidos. Super recomendo!"</p>
+            <cite class="testimonial__author">- João Pereira</cite>
+          </blockquote>
+        </div>
+      </div>
+    </section>
 
-  <section id="contato">
-    <h2>Entre em Contato</h2>
-    <p>Endereço: Rua Fictícia, 123 - Ipiaú, BA</p>
-    <p>Telefone: (73) 99999-9999</p>
-    <p>Email: contato@agenciacriativa.com</p>
+    <section id="contato" class="section section--background">
+      <div class="container">
+        <h2 class="section__title">Entre em Contato</h2>
+        <p class="contact__info">Endereço: Rua Fictícia, 123 - Ipiaú, BA</p>
+        <p class="contact__info">Telefone: (73) 99999-9999</p>
+        <p class="contact__info">Email: contato@agenciacriativa.com</p>
 
-    <form>
-      <input type="text" name="nome" placeholder="Seu nome" required>
-      <input type="email" name="email" placeholder="Seu e-mail" required>
-      <textarea name="mensagem" placeholder="Sua mensagem" required></textarea>
-      <button type="submit">Enviar</button>
-    </form>
-  </section>
+        <form class="contact-form">
+          <input type="text" name="nome" placeholder="Seu nome" class="contact-form__input" required>
+          <input type="email" name="email" placeholder="Seu e-mail" class="contact-form__input" required>
+          <textarea name="mensagem" placeholder="Sua mensagem" class="contact-form__input" required></textarea>
+          <button type="submit" class="btn btn--primary">Enviar</button>
+        </form>
+      </div>
+    </section>
+  </main>
 
-  <footer>
+  <footer class="footer">
     <p>&copy; 2025 Agência Criativa Web - Todos os direitos reservados</p>
   </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>
